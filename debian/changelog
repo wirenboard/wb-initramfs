@@ -1,8 +1,9 @@
 wb-initramfs (1.6.3) stable; urgency=medium
 
-  * Add LICENSE (MIT-WB): Wiren Board as the copyright holder, 2017 as the first
-    publication year, use restricted to Wiren Board equipment
-  * Fill debian/copyright in the DEP-5 format
+  * Add LICENSE (MIT-WB) for the scripts of this repo: Wiren Board as the
+    copyright holder, 2017 as the first publication year, use restricted to
+    Wiren Board equipment; the third-party programs in the image keep their
+    own licenses
 
  -- Ekaterina Volkova <ekaterina.volkova@wirenboard.com>  Mon, 23 Nov 2026 13:55:37 +0000
 
