@@ -51,3 +51,10 @@ wb8:
 => load mmc 1:2 0x4FA00000 /boot/dtbs/allwinner/sun50i-h616-wirenboard8xx.dtb
 => booti 0x40080000 - 0x4FA00000
 ```
+
+Лицензия
+--------
+
+`LICENSE` (The WB License, MIT-WB) относится к скриптам этого репозитория. Образ
+собирается из программ прошивки контроллера (busybox, bash, dropbear, rsync, openssl
+и другие), они остаются под своими собственными лицензиями.
