@@ -92,7 +92,8 @@ install_file "$FILES_DIR/init" "/init"
 install_file "$FILES_DIR/shadow" "/etc/shadow"
 install_file "$FILES_DIR/fstab" "/etc/fstab"
 install_file "$FILES_DIR/dropbear_rsa_host_key" "/etc/dropbear/dropbear_rsa_host_key"
-install_file "$FILES_DIR/dropbear_dss_host_key" "/etc/dropbear/dropbear_dss_host_key"
+install_file "$FILES_DIR/dropbear_ecdsa_host_key" "/etc/dropbear/dropbear_ecdsa_host_key"
+install_file "$FILES_DIR/dropbear_ed25519_host_key" "/etc/dropbear/dropbear_ed25519_host_key"
 install_file "$FILES_DIR/udhcpd.conf" "/etc/udhcpd.conf"
 install_file "$FILES_DIR/usb_net.sh" "/bin/usb_net"
 install_file "$FILES_DIR/libupdate.sh" "/lib/libupdate.sh"
@@ -177,6 +178,7 @@ FROM_ROOTFS=(
     /sbin/resize2fs
     /sbin/e2fsck
     /sbin/fdisk
+    /usr/sbin/memtester
 )
 
 for f in "${FROM_ROOTFS[@]}"; do
